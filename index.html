@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LessonLedger: lesson package & payment tracker for tutors</title>
+<meta name="description" content="A Google Sheets and Excel tracker for tutors who sell lesson packages: lessons left, who owes you, renewals, and ready-to-send reminder messages in English or Traditional Chinese.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Microsoft JhengHei",sans-serif;color:#101828;line-height:1.6;background:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{background:#1F3A5F;color:#fff;padding:56px 0 60px}
+.eyebrow{color:#c7d7fe;letter-spacing:.06em;font-size:14px;text-transform:uppercase}
+h1{font-size:44px;line-height:1.15;margin:10px 0 14px}h2{color:#1F3A5F;font-size:28px;margin:0 0 14px}
+.lead{font-size:20px;max-width:640px}.zh{color:#c7d7fe;font-size:17px}
+.btn{display:inline-block;background:#7A5AF8;color:#fff;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:10px;font-size:17px;margin:20px 12px 0 0}
+.btn.ghost{background:transparent;border:2px solid #c7d7fe}
+section{padding:52px 0;border-bottom:1px solid #eaecf0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{border:1px solid #eaecf0;border-radius:12px;padding:18px;background:#fcfcfd}.card b{color:#1F3A5F}
+img.shot{width:100%;border-radius:12px;border:1px solid #eaecf0;box-shadow:0 6px 24px rgba(16,24,40,.08);margin:10px 0 26px}
+.price{font-size:40px;font-weight:bold;color:#1F3A5F}.strike{text-decoration:line-through;color:#98a2b3;font-size:22px;margin-left:8px}
+.note{color:#667085;font-size:14px}details{border:1px solid #eaecf0;border-radius:10px;padding:12px 16px;margin:10px 0}summary{font-weight:bold;cursor:pointer}
+footer{padding:30px 0;color:#667085;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">For independent tutors · 家教老師</div>
+  <h1>Stop losing money on<br>unpaid lessons and missed renewals.</h1>
+  <p class="lead">LessonLedger shows every student's lessons left, who owes you and who needs to renew, and writes the payment reminder for you in English or Traditional Chinese. A Google Sheets and Excel tracker for tutors who sell lesson packages. Pay once, with no monthly subscription.</p>
+  <p class="zh">剩幾堂、誰還沒付、誰該續約，一目了然；提醒家長的 LINE 訊息自動寫好。</p>
+  <a class="btn" href="mailto:lessonledger.help@gmail.com?subject=LessonLedger%20early%20access">Request early access</a><a class="btn ghost" href="https://docs.google.com/spreadsheets/d/1Ax8ERrGnD6g1tvwWXbyQ7k8e5h4PbCzjBU9AG279Mwo/edit?usp=sharing" target="_blank" rel="noopener">Open the live demo</a>
+</div></header>
+
+<section><div class="wrap">
+  <h2>What it does for you</h2>
+  <div class="grid">
+    <div class="card"><b>Tracks unpaid lessons</b><br>See who has had more lessons than they paid for, and how much they owe.</div>
+    <div class="card"><b>Manages prepaid packages</b><br>Lessons left per student, package expiry, and pay-per-lesson students too.</div>
+    <div class="card"><b>Spots renewals early</b><br>Flags students with 2 lessons left (you choose the number) or a package about to expire.</div>
+    <div class="card"><b>Writes the reminder</b><br>A polite message in English or 繁體中文 for each student. Copy it into LINE, WhatsApp or email.</div>
+    <div class="card"><b>Counts cancellations your way</b><br>Done, late cancel (charged), no-show (charged), free cancellation. 90-minute lesson = 1.5.</div>
+    <div class="card"><b>Statements for parents</b><br>Pick a student and a month, then print or save a PDF. Plus income this month and the last 6 months.</div>
+  </div>
+</div></section>
+
+<section id="demo"><div class="wrap">
+  <h2>See it</h2>
+  <img class="shot" src="img/1_dashboard.png" alt="Dashboard with income, students to message and ready-made reminder messages">
+  <img class="shot" src="img/2_students.png" alt="Students sheet with lessons left, status and amounts owed">
+  <img class="shot" src="img/3_statement.png" alt="Monthly lesson statement for a parent">
+  <p class="note">Screens show the demo file with sample students. <a href="https://docs.google.com/spreadsheets/d/1Ax8ERrGnD6g1tvwWXbyQ7k8e5h4PbCzjBU9AG279Mwo/edit?usp=sharing" target="_blank" rel="noopener">Open the demo in Google Sheets</a> (view only).</p>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>Price</h2>
+  <div class="grid">
+    <div class="card"><b>LessonLedger template</b><div class="price">$9<span class="strike">$12</span></div>Launch price with code LAUNCH9. One-time payment, no subscription.<br>Google Sheets copy + Excel file (Excel 2019 / Microsoft 365) + quick-start guide (EN/中文).<br><a class="btn" href="mailto:lessonledger.help@gmail.com?subject=LessonLedger%20early%20access">Request early access</a></div>
+    <div class="card"><b>Set up for you</b><div class="price" style="font-size:28px">From $49</div>Send your student list and package prices, and we set up LessonLedger for you. Custom spreadsheet automation for tutoring businesses is quoted separately.<br><a class="btn ghost" style="color:#1F3A5F;border-color:#1F3A5F" href="mailto:lessonledger.help@gmail.com?subject=LessonLedger%20setup">Ask about setup</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Does it send reminders or take payments automatically?</summary>No. It writes the message and you copy and paste it. If you want automatic sending and online payments, subscription tools such as TutorBird or Teachworks do that.</details>
+  <details><summary>Where is my data?</summary>In your own Google Drive or on your computer. We never see it.</details>
+  <details><summary>Can I use it on my phone?</summary>It opens in the Google Sheets app, but entering lessons is easier on a computer.</details>
+  <details><summary>How many students?</summary>Up to 200 students, 1,000 payments and 3,000 lessons per file.</details>
+  <details><summary>Refunds</summary>Not happy with it? Email us within 14 days of purchase for a full refund. No questions asked.</details>
+</div></section>
+
+<footer><div class="wrap">
+  LessonLedger · Contact: <a href="mailto:lessonledger.help@gmail.com">lessonledger.help@gmail.com</a><br>
+  Digital product delivered by download after purchase. Payments are processed by Polar (merchant of record).<br>
+  <a href="policies.html">Refunds, privacy &amp; terms</a> · This site uses no cookies or analytics.
+</div></footer>
+</body>
+</html>
